@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#eef4ff;
+    color:#1e293b;
+}
+
+header{
+    background:linear-gradient(135deg,#3b82f6,#2563eb);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:17px;
+    margin-bottom:25px;
+}
+
+#searchInput{
+    width:60%;
+    max-width:550px;
+    padding:15px 20px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    font-size:16px;
+    box-shadow:0 6px 15px rgba(0,0,0,.15);
+}
+
+main{
+    width:90%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+.count{
+    color:#2563eb;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.threat-item{
+    background:white;
+    margin-bottom:18px;
+    padding:22px 28px;
+    border-radius:14px;
+    box-shadow:0 6px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.threat-item:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(37,99,235,.18);
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+h2{
+    color:#3156d3;
+    font-size:30px;
+}
+
+.category{
+    margin-top:8px;
+    color:#64748b;
+    font-size:18px;
+}
+
+.view-btn{
+    display:none;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.view-btn:hover{
+    background:#1d4ed8;
+}
+
+.threat-item:hover .view-btn{
+    display:block;
+}
+
+.details{
+    display:none;
+    margin-top:20px;
+    border-top:1px solid #dbeafe;
+    padding-top:20px;
+    animation:fade .3s;
+}
+
+.details.show{
+    display:block;
+}
+
+.details p{
+    margin-bottom:12px;
+    line-height:1.7;
+    font-size:16px;
+}
+
+.risk{
+    padding:6px 14px;
+    border-radius:20px;
+    color:white;
+    font-weight:bold;
+}
+
+.critical{
+    background:#dc2626;
+}
+
+.high{
+    background:#ea580c;
+}
+
+.medium{
+    background:#ca8a04;
+}
+
+.low{
+    background:#16a34a;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+.top{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+}
+
+#searchInput{
+    width:90%;
+}
+
+.view-btn{
+    display:block;
+}
+
+}

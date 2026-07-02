@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Threat Encyclopedia</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to the Cyber Threat Encyclopedia</h1>
+    <p>Search, explore, and learn about common cyber threats.</p>
+    <input type="text" id="searchInput" placeholder="Search threats...">
+</header>
+
+<main>
+    <p class="count">30 Cyber Threats</p>
+
+    <div class="threat-list">
+        {% for threat in threats %}
+        <div class="threat-item" data-name="{{ threat.name|lower }}">
+            <div class="top">
+                <div>
+                    <h2>{{ loop.index }}. {{ threat.name }}</h2>
+                    <p class="category">{{ threat.category }}</p>
+                </div>
+
+                <button class="view-btn">View Details</button>
+            </div>
+
+            <div class="details">
+                <p><b>Risk Level:</b> 
+                    <span class="risk {{ threat.risk|lower }}">{{ threat.risk }}</span>
+                </p>
+                <p><b>Description:</b> {{ threat.description }}</p>
+                <p><b>How it Works:</b> {{ threat.working }}</p>
+                <p><b>Real-World Example:</b> {{ threat.example }}</p>
+                <p><b>Mitigation:</b> {{ threat.mitigation }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</main>
+
+<script>
+    const searchInput = document.getElementById("searchInput");
+    const threats = document.querySelectorAll(".threat-item");
+
+    searchInput.addEventListener("input", function () {
+        const value = searchInput.value.toLowerCase();
+
+        threats.forEach(function (threat) {
+            const name = threat.dataset.name;
+            threat.style.display = name.includes(value) ? "block" : "none";
+        });
+    });
+
+    document.querySelectorAll(".view-btn").forEach(function (button) {
+        button.addEventListener("click", function () {
+            const details = this.closest(".threat-item").querySelector(".details");
+            details.classList.toggle("show");
+            this.textContent = details.classList.contains("show") ? "Hide Details" : "View Details";
+        });
+    });
+</script>
+
+</body>
+</html>

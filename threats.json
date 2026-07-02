@@ -1,0 +1,274 @@
+[
+  {
+    "name": "SQL Injection",
+    "category": "Web Attack",
+    "risk": "Critical",
+    "description": "SQL Injection (SQLi) is a cyber attack where an attacker inserts malicious SQL statements into an application's input fields to manipulate the database. This can expose, modify, or delete sensitive data.",
+    "working": "The attacker enters SQL commands into forms, search boxes, or URLs. If the application does not validate the input correctly, the database executes the malicious query.",
+    "example": "The Heartland Payment Systems breach (2008) involved SQL Injection techniques that contributed to the theft of millions of payment card records.",
+    "mitigation": "Use parameterized queries, prepared statements, input validation, least-privilege database accounts, and Web Application Firewalls (WAF)."
+  },
+  {
+    "name": "Cross-Site Scripting (XSS)",
+    "category": "Web Attack",
+    "risk": "High",
+    "description": "Cross-Site Scripting (XSS) is a vulnerability that allows attackers to inject malicious JavaScript into trusted websites. The malicious script executes in the victim's browser.",
+    "working": "Attackers inject scripts into comments, forms, or URLs. When another user visits the page, the browser executes the script, allowing attackers to steal cookies or session information.",
+    "example": "The Samy Worm on MySpace spread rapidly using a Stored XSS vulnerability.",
+    "mitigation": "Sanitize user input, encode output, implement Content Security Policy (CSP), and use HttpOnly cookies."
+  },
+  {
+    "name": "Cross-Site Request Forgery (CSRF)",
+    "category": "Web Attack",
+    "risk": "High",
+    "description": "CSRF tricks authenticated users into performing actions they did not intend while logged into a trusted website.",
+    "working": "The attacker creates a malicious webpage that sends requests using the victim's active login session without their knowledge.",
+    "example": "A fake webpage silently sending a money transfer request while the victim is logged into online banking.",
+    "mitigation": "Use CSRF tokens, SameSite cookies, verify Origin headers, and require re-authentication for sensitive actions."
+  },
+  {
+    "name": "Ransomware",
+    "category": "Malware",
+    "risk": "Critical",
+    "description": "Ransomware is malware that encrypts files or locks devices and demands payment to restore access.",
+    "working": "It usually spreads through phishing emails, malicious downloads, or software vulnerabilities. Once executed, it encrypts files and displays a ransom message.",
+    "example": "The WannaCry ransomware attack affected more than 200,000 computers across 150 countries in 2017.",
+    "mitigation": "Maintain offline backups, update software regularly, use antivirus software, and educate users about phishing attacks."
+  },
+  {
+    "name": "Botnet",
+    "category": "Network Attack",
+    "risk": "High",
+    "description": "A botnet is a network of compromised computers or IoT devices controlled remotely by cybercriminals.",
+    "working": "Malware infects devices and connects them to a command-and-control server. Attackers use these devices to launch large-scale cyber attacks.",
+    "example": "The Mirai Botnet infected thousands of IoT devices and launched one of the largest DDoS attacks in history.",
+    "mitigation": "Update device firmware, change default passwords, disable unnecessary services, and monitor network activity."
+  },
+  {
+    "name": "Man-in-the-Middle (MITM)",
+    "category": "Network Attack",
+    "risk": "High",
+    "description": "A Man-in-the-Middle attack occurs when an attacker secretly intercepts communication between two parties.",
+    "working": "The attacker positions themselves between the sender and receiver to capture, modify, or monitor transmitted information.",
+    "example": "Attackers using fake public Wi-Fi hotspots to capture login credentials.",
+    "mitigation": "Use HTTPS, VPNs, encrypted communication, certificate validation, and avoid unsecured public Wi-Fi."
+  },
+  {
+    "name": "DNS Spoofing",
+    "category": "Network Attack",
+    "risk": "High",
+    "description": "DNS Spoofing redirects users to malicious websites by altering DNS records or poisoning DNS caches.",
+    "working": "Attackers manipulate DNS responses so users are redirected to fake websites without their knowledge.",
+    "example": "Users attempting to access their bank are redirected to a fake banking website designed to steal credentials.",
+    "mitigation": "Use DNSSEC, trusted DNS servers, HTTPS, and secure DNS configurations."
+  },
+  {
+    "name": "Rootkit",
+    "category": "Malware",
+    "risk": "Critical",
+    "description": "A rootkit is malware designed to hide itself within an operating system while giving attackers privileged access.",
+    "working": "It modifies system files and processes to avoid detection while maintaining administrator-level access.",
+    "example": "The Sony BMG Rootkit controversy exposed millions of users to security risks.",
+    "mitigation": "Use anti-rootkit tools, keep systems updated, enable Secure Boot, and reinstall the operating system if necessary."
+  },
+  {
+    "name": "Phishing",
+    "category": "Social Engineering",
+    "risk": "High",
+    "description": "Phishing is a cyber attack that tricks users into revealing passwords, banking details, or other confidential information through fake emails, messages, or websites.",
+    "working": "Attackers impersonate trusted organizations and persuade victims to click malicious links or download infected attachments.",
+    "example": "The Google Docs phishing campaign tricked thousands of users into granting attackers access to their Google accounts.",
+    "mitigation": "Verify sender identity, avoid suspicious links, enable Multi-Factor Authentication (MFA), and use spam filtering."
+  },
+  {
+    "name": "Spear Phishing",
+    "category": "Social Engineering",
+    "risk": "High",
+    "description": "Spear phishing is a targeted phishing attack directed at a specific person or organization using personalized information.",
+    "working": "Attackers research the victim and create highly convincing emails or messages to gain trust and steal sensitive information.",
+    "example": "The Target data breach began with a spear phishing attack against a third-party vendor.",
+    "mitigation": "Conduct employee awareness training, verify unusual requests, enable MFA, and limit publicly available personal information."
+  }
+  ,
+  {
+    "name": "Malware",
+    "category": "Malware",
+    "risk": "High",
+    "description": "Malware is any software intentionally designed to damage, disrupt, or gain unauthorized access to computer systems.",
+    "working": "It spreads through infected downloads, email attachments, malicious websites, or USB devices. Once installed, it performs harmful actions such as stealing data, corrupting files, or spying on users.",
+    "example": "Emotet malware infected millions of computers through phishing campaigns.",
+    "mitigation": "Use antivirus software, keep systems updated, avoid suspicious downloads, and regularly scan devices."
+  },
+  {
+    "name": "Trojan Horse",
+    "category": "Malware",
+    "risk": "High",
+    "description": "A Trojan Horse is malware disguised as legitimate software to trick users into installing it.",
+    "working": "After installation, it secretly creates backdoors, steals information, or downloads additional malware.",
+    "example": "The Zeus Trojan stole banking credentials from millions of users worldwide.",
+    "mitigation": "Download software only from trusted sources, use antivirus software, and scan downloaded files."
+  },
+  {
+    "name": "Worm",
+    "category": "Malware",
+    "risk": "High",
+    "description": "A worm is self-replicating malware that spreads automatically across computers and networks without user interaction.",
+    "working": "It exploits software vulnerabilities to copy itself from one system to another, consuming bandwidth and system resources.",
+    "example": "The Conficker Worm infected millions of Windows computers worldwide.",
+    "mitigation": "Apply security patches, use firewalls, and disable unnecessary network services."
+  },
+  {
+    "name": "Spyware",
+    "category": "Malware",
+    "risk": "High",
+    "description": "Spyware secretly monitors user activity and collects sensitive information without the user's knowledge.",
+    "working": "It records passwords, browsing history, screenshots, and personal information before sending it to attackers.",
+    "example": "Pegasus Spyware targeted journalists, activists, and government officials.",
+    "mitigation": "Install anti-spyware software, update operating systems, and avoid installing untrusted applications."
+  },
+  {
+    "name": "Adware",
+    "category": "Malware",
+    "risk": "Medium",
+    "description": "Adware displays unwanted advertisements and may collect browsing information for advertising purposes.",
+    "working": "It is often bundled with free software and continuously displays pop-up ads or redirects browsers.",
+    "example": "Fireball Adware infected more than 250 million computers worldwide.",
+    "mitigation": "Install software only from trusted sources, use ad blockers, and regularly scan the system."
+  },
+  {
+    "name": "Keylogger",
+    "category": "Malware",
+    "risk": "High",
+    "description": "A keylogger records every key pressed on a keyboard to steal sensitive information such as passwords and banking details.",
+    "working": "It runs silently in the background, logs keystrokes, and sends the captured information to attackers.",
+    "example": "Agent Tesla is a popular keylogger used in phishing attacks.",
+    "mitigation": "Use antivirus software, enable Multi-Factor Authentication, and avoid suspicious downloads."
+  },
+  {
+    "name": "Brute Force Attack",
+    "category": "Password Attack",
+    "risk": "High",
+    "description": "A brute force attack repeatedly tries different password combinations until the correct one is found.",
+    "working": "Automated tools rapidly test thousands of password combinations against login pages.",
+    "example": "Many WordPress websites are targeted by brute force login attacks every day.",
+    "mitigation": "Use strong passwords, enable Multi-Factor Authentication, and implement account lockout policies."
+  },
+  {
+    "name": "Password Spraying",
+    "category": "Password Attack",
+    "risk": "High",
+    "description": "Password spraying uses one common password against many user accounts to avoid account lockouts.",
+    "working": "Instead of attacking one account repeatedly, attackers try a small number of common passwords across multiple accounts.",
+    "example": "Microsoft has reported frequent Office 365 password spraying attacks.",
+    "mitigation": "Block weak passwords, enable Multi-Factor Authentication, and monitor failed login attempts."
+  },
+  {
+    "name": "Credential Stuffing",
+    "category": "Password Attack",
+    "risk": "High",
+    "description": "Credential stuffing uses usernames and passwords leaked from previous data breaches to access other accounts.",
+    "working": "Attackers automate login attempts because many users reuse the same password across different websites.",
+    "example": "Streaming services and online shopping websites have experienced credential stuffing attacks.",
+    "mitigation": "Use unique passwords for every account, use a password manager, and enable Multi-Factor Authentication."
+  },
+  {
+    "name": "Distributed Denial-of-Service (DDoS)",
+    "category": "Network Attack",
+    "risk": "High",
+    "description": "A DDoS attack overwhelms a website, server, or network with massive amounts of traffic, making it unavailable to legitimate users.",
+    "working": "Thousands of compromised devices from a botnet send requests simultaneously until the target server becomes overloaded.",
+    "example": "The Dyn DNS attack in 2016 disrupted Twitter, Netflix, Spotify, and many other major websites.",
+    "mitigation": "Use DDoS protection services, load balancing, traffic filtering, and rate limiting."
+  }
+  ,
+  {
+    "name": "Social Engineering",
+    "category": "Human-Based Attack",
+    "risk": "High",
+    "description": "Social engineering is a technique that manipulates people into revealing confidential information or performing actions that compromise security.",
+    "working": "Instead of exploiting software vulnerabilities, attackers exploit human emotions such as trust, fear, curiosity, or urgency to trick victims.",
+    "example": "A fake IT support employee asks an employee to share their login credentials over the phone.",
+    "mitigation": "Provide cybersecurity awareness training, verify identities before sharing information, and follow security policies."
+  },
+  {
+    "name": "Zero-Day Attack",
+    "category": "Software Vulnerability",
+    "risk": "Critical",
+    "description": "A Zero-Day Attack exploits a software vulnerability before the software developer releases a security patch.",
+    "working": "Attackers discover unknown vulnerabilities and exploit them before they are publicly known or fixed.",
+    "example": "The Stuxnet worm used multiple zero-day vulnerabilities to attack industrial control systems.",
+    "mitigation": "Install updates immediately, use endpoint protection, intrusion detection systems, and layered security."
+  },
+  {
+    "name": "Session Hijacking",
+    "category": "Web Attack",
+    "risk": "High",
+    "description": "Session hijacking allows attackers to take control of a user's active web session.",
+    "working": "Attackers steal session cookies or authentication tokens and impersonate legitimate users.",
+    "example": "Stealing session cookies from an unsecured HTTP website.",
+    "mitigation": "Use HTTPS, secure cookies, session expiration, and Multi-Factor Authentication."
+  },
+  {
+    "name": "Clickjacking",
+    "category": "Web Attack",
+    "risk": "Medium",
+    "description": "Clickjacking tricks users into clicking hidden buttons or links without realizing what they are clicking.",
+    "working": "Attackers place transparent or invisible layers over legitimate web pages to capture user clicks.",
+    "example": "A hidden button causing a user to unknowingly approve a malicious action.",
+    "mitigation": "Use X-Frame-Options, Content Security Policy (CSP), and confirmation dialogs for sensitive actions."
+  },
+  {
+    "name": "Insider Threat",
+    "category": "Organizational Threat",
+    "risk": "High",
+    "description": "An insider threat comes from employees, contractors, or trusted individuals who intentionally or accidentally compromise security.",
+    "working": "Authorized users misuse their access to steal, leak, modify, or destroy confidential information.",
+    "example": "The Edward Snowden incident involving the disclosure of classified government information.",
+    "mitigation": "Implement least-privilege access, monitor user activities, and conduct regular security training."
+  },
+  {
+    "name": "Supply Chain Attack",
+    "category": "Software Attack",
+    "risk": "Critical",
+    "description": "A supply chain attack targets trusted vendors, suppliers, or software providers to distribute malware to many organizations.",
+    "working": "Attackers compromise trusted software updates or third-party services that customers rely on.",
+    "example": "The SolarWinds Orion attack compromised thousands of organizations worldwide.",
+    "mitigation": "Assess vendor security, verify software integrity, use code signing, and monitor third-party access."
+  },
+  {
+    "name": "Drive-by Download",
+    "category": "Web Attack",
+    "risk": "High",
+    "description": "A drive-by download automatically installs malware when a user visits a compromised or malicious website.",
+    "working": "The website exploits browser vulnerabilities to silently download malware without user permission.",
+    "example": "The Angler Exploit Kit infected users simply by visiting compromised websites.",
+    "mitigation": "Keep browsers updated, disable unnecessary plugins, and avoid suspicious websites."
+  },
+  {
+    "name": "File Inclusion Attack (LFI/RFI)",
+    "category": "Web Attack",
+    "risk": "High",
+    "description": "File Inclusion attacks force a web application to load unauthorized local or remote files.",
+    "working": "Attackers manipulate file path parameters to access sensitive system files or execute malicious scripts.",
+    "example": "Local File Inclusion vulnerabilities found in insecure PHP applications.",
+    "mitigation": "Validate file paths, restrict file permissions, and disable remote file inclusion."
+  },
+  {
+    "name": "Privilege Escalation",
+    "category": "System Attack",
+    "risk": "High",
+    "description": "Privilege escalation allows attackers to gain higher permissions than originally intended.",
+    "working": "Attackers exploit software flaws, weak configurations, or stolen credentials to obtain administrator privileges.",
+    "example": "Windows privilege escalation vulnerabilities that allow standard users to gain administrator access.",
+    "mitigation": "Apply security patches, enforce least privilege, and regularly audit user permissions."
+  },
+  {
+    "name": "Data Breach",
+    "category": "Data Security Threat",
+    "risk": "Critical",
+    "description": "A data breach is the unauthorized access, theft, or exposure of confidential information stored by an organization.",
+    "working": "Attackers exploit vulnerabilities, malware, insider threats, or stolen credentials to access sensitive data.",
+    "example": "The Equifax breach exposed the personal information of approximately 147 million people.",
+    "mitigation": "Encrypt sensitive data, use strong authentication, monitor systems continuously, and patch vulnerabilities promptly."
+  }
+]
